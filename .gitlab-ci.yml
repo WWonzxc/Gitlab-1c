@@ -1,0 +1,21 @@
+﻿default:
+  tags:
+    - smoke-runner
+
+stages:
+  - test
+
+smoke_tests:
+  stage: test
+  script:
+    - chcp 65001
+    - $VA_EPF = "C:\Van_test\vanessa-automation\vanessa-automation.epf"
+    - $VA_PARAM = "C:\Van_test\config-vanessa\VAParams.json"
+    - echo "Запуск дымовых тестов..."
+    - & "C:\Program Files\1cv8\8.3.27.1859\bin\1cv8c.exe" /N"Администратор" /P"" /TestManager /Execute $VA_EPF /IBConnectionString "Srvr=""localhost"";Ref=""dev_base"";" /C"StartFeaturePlayer;QuietInstallVanessaExt;VAParams=$VA_PARAM"
+  timeout: 120 minutes
+  artifacts:
+    paths:
+      - allure_result/
+    expire_in: 3 days
+    when: always
