@@ -8,5 +8,16 @@ stages:
 smoke_tests:
   stage: test
   script:
-    - echo "Запуск дымовых тестов"
+    - chcp 65001
+    - $VA_EPF = "C:\Van_test\vanessa-automation\vanessa-automation.epf"
+    - $VA_PARAM = "C:\Van_test\config-vanessa\VAParams.json"
+    - echo "Запуск дымовых тестов..."
+    - $connection = "Srvr=localhost;Ref=dev_base;"
+    - $cmd = "StartFeaturePlayer;QuietInstallVanessaExt;VAParams=$VA_PARAM"
+    - & "C:\Program Files\1cv8\8.3.27.1859\bin\1cv8c.exe" /N"Администратор" /P"" /TestManager /Execute $VA_EPF /IBConnectionString $connection /C$cmd
   timeout: 120 minutes
+  artifacts:
+    paths:
+      - allure_result/
+    expire_in: 3 days
+    when: always
