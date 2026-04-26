@@ -4,6 +4,7 @@ default:
 
 stages:
   - test
+  - report
 
 smoke_tests:
   stage: test
@@ -19,3 +20,15 @@ smoke_tests:
       - allure_result/
     expire_in: 3 days
     when: always
+
+allure_report:
+  stage: report
+  script:
+    - echo "Формирование отчёта Allure..."
+    - '& "C:\allure\bin\allure.bat" generate "C:\1c-repo\allure_result" --clean -o allure-report --single-file'
+  artifacts:
+    paths:
+      - allure-report/
+    expire_in: 30 days
+    when: always
+  when: always
