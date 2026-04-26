@@ -1,0 +1,42 @@
+{
+	"uuid": "f3830ea1-3323-460e-8956-88205498b98d",
+	"name": "Контекст_Открытие формы списка документа \"Расход товара\" (РасходТовара)",
+	"description": "",
+	"children": [
+		"1863adcf-41af-4993-9dee-857920d2bcb3"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167495543,
+			"stop": 1777167495650,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167495650,
+			"stop": 1777167495765,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

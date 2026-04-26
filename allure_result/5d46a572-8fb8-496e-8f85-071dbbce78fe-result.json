@@ -1,0 +1,118 @@
+{
+	"uuid": "5d46a572-8fb8-496e-8f85-071dbbce78fe",
+	"historyId": "022_документы_формаобъекта.feature_открытие формы документа \"операция по учету товаров\" (операцияпоучетутоваров)_a364233a35cccb502841bb2a10e93b9d",
+	"name": "Открытие формы документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)",
+	"fullName": "022_документы_формаобъекта.feature_открытие формы документа \"операция по учету товаров\" (операцияпоучетутоваров)",
+	"testCaseId": "a364233a35cccb502841bb2a10e93b9d",
+	"start": 1777167497576,
+	"stop": 1777167498319,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму документа \"ОперацияПоУчетуТоваров\"",
+			"start": 1777167497976,
+			"stop": 1777167497983,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ОперацияПоУчетуТоваров"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777167497983,
+			"stop": 1777167498309,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777167498309,
+			"stop": 1777167498312,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777167498312,
+			"stop": 1777167498319,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

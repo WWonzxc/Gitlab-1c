@@ -1,0 +1,118 @@
+{
+	"uuid": "1863adcf-41af-4993-9dee-857920d2bcb3",
+	"historyId": "021_документы_формасписка.feature_открытие формы списка документа \"расход товара\" (расходтовара)_a507c632ab593643e689bbbebaeedfd8",
+	"name": "Открытие формы списка документа \"Расход товара\" (РасходТовара)",
+	"fullName": "021_документы_формасписка.feature_открытие формы списка документа \"расход товара\" (расходтовара)",
+	"testCaseId": "a507c632ab593643e689bbbebaeedfd8",
+	"start": 1777167495541,
+	"stop": 1777167496255,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму списка документа \"РасходТовара\"",
+			"start": 1777167495947,
+			"stop": 1777167495950,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "РасходТовара"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777167495950,
+			"stop": 1777167496246,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777167496246,
+			"stop": 1777167496248,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777167496248,
+			"stop": 1777167496254,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка документа \"Расход товара\" (РасходТовара)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка документа \"Расход товара\" (РасходТовара)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

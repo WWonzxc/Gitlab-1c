@@ -1,0 +1,42 @@
+{
+	"uuid": "7c7b9896-57c7-4fbe-98d3-36d51cfaa685",
+	"name": "Контекст_Запись элемента документа \"Заказ\" (Заказ)",
+	"description": "",
+	"children": [
+		"dddea09b-7f36-4781-a20b-8891e703023b"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167502253,
+			"stop": 1777167502311,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167502311,
+			"stop": 1777167502449,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

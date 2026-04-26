@@ -1,0 +1,118 @@
+{
+	"uuid": "7374578a-e94f-4b03-8a21-289c93c54f8a",
+	"historyId": "042_отчеты_формаобъекта.feature_открытие формы отчета \"остатки товаров\" (остаткитоваровнаскладах)_1f88d0c1461f180d054ed3a5189c449c",
+	"name": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладах)",
+	"fullName": "042_отчеты_формаобъекта.feature_открытие формы отчета \"остатки товаров\" (остаткитоваровнаскладах)",
+	"testCaseId": "1f88d0c1461f180d054ed3a5189c449c",
+	"start": 1777167522356,
+	"stop": 1777167523097,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму отчета \"ОстаткиТоваровНаСкладах\"",
+			"start": 1777167522760,
+			"stop": 1777167522763,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ОстаткиТоваровНаСкладах"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777167522763,
+			"stop": 1777167523089,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777167523090,
+			"stop": 1777167523092,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777167523093,
+			"stop": 1777167523097,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладах)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладах)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

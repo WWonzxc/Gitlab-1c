@@ -1,0 +1,118 @@
+{
+	"uuid": "6a50aa28-7c19-4c72-8647-a29dc49e21d1",
+	"historyId": "032_журналыдокументов_формаобъекта.feature_открытие формы журнала документов \"документы продаж\" (документыпродаж)_e0e2ddfc592d2063ed8d5d14f2e89e6a",
+	"name": "Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)",
+	"fullName": "032_журналыдокументов_формаобъекта.feature_открытие формы журнала документов \"документы продаж\" (документыпродаж)",
+	"testCaseId": "e0e2ddfc592d2063ed8d5d14f2e89e6a",
+	"start": 1777167519317,
+	"stop": 1777167520325,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму журнала документов \"ДокументыПродаж\"",
+			"start": 1777167519711,
+			"stop": 1777167519719,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ДокументыПродаж"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777167519719,
+			"stop": 1777167520193,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777167520193,
+			"stop": 1777167520195,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777167520320,
+			"stop": 1777167520325,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

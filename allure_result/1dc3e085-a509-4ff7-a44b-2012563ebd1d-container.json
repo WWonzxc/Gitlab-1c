@@ -1,0 +1,42 @@
+{
+	"uuid": "69e30e24-9b46-4e47-8f49-2ca0272056b8",
+	"name": "Контекст_Открытие формы обработки \"Путеводитель по конфигурации\" (Путеводитель)",
+	"description": "",
+	"children": [
+		"1dc3e085-a509-4ff7-a44b-2012563ebd1d"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167528855,
+			"stop": 1777167528906,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167528906,
+			"stop": 1777167529068,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

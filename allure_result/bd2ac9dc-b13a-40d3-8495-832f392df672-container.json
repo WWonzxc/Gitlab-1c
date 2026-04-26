@@ -1,0 +1,42 @@
+{
+	"uuid": "c13d42ce-c36a-4649-91cc-73208fb63ded",
+	"name": "Контекст_Запись элемента справочника \"Значения характеристик\" (ЗначенияХарактеристик)",
+	"description": "",
+	"children": [
+		"bd2ac9dc-b13a-40d3-8495-832f392df672"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167408248,
+			"stop": 1777167408355,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167408355,
+			"stop": 1777167408654,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

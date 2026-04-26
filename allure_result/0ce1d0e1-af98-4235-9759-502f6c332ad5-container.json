@@ -1,0 +1,42 @@
+{
+	"uuid": "085824f7-0516-4514-891c-eb9c95f24f0a",
+	"name": "Контекст_Открытие формы обработки \"Управление агрегатами продаж\" (УправлениеАгрегатамиПродаж)",
+	"description": "",
+	"children": [
+		"0ce1d0e1-af98-4235-9759-502f6c332ad5"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167532713,
+			"stop": 1777167532770,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167532770,
+			"stop": 1777167532923,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

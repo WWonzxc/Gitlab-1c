@@ -1,0 +1,42 @@
+{
+	"uuid": "833f731a-3752-4e88-bcfa-7319f8e0aced",
+	"name": "Контекст_Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)",
+	"description": "",
+	"children": [
+		"c61dd10e-6752-4f3b-8430-07fb253f56a8"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167527228,
+			"stop": 1777167527271,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167527271,
+			"stop": 1777167527437,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

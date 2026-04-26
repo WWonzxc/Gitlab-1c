@@ -1,0 +1,42 @@
+{
+	"uuid": "7a310944-632a-4f7d-acb7-c5d11174742f",
+	"name": "Контекст_Открытие формы обработки \"Удаление помеченных объектов\" (УдалениеПомеченныхОбъектов)",
+	"description": "",
+	"children": [
+		"e819a708-1afe-4628-915a-eae634d3d33a"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777167531706,
+			"stop": 1777167531758,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777167531758,
+			"stop": 1777167531903,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}
