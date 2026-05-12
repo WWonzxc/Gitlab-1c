@@ -1,0 +1,42 @@
+{
+	"uuid": "7e19f45c-ad4f-4458-9dc2-312cd44556de",
+	"name": "Контекст_Запись элемента документа \"Оплата\" (Оплата)",
+	"description": "",
+	"children": [
+		"b7d1f80d-e219-4724-ae8a-7da141f18827"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245165498,
+			"stop": 1777245165633,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245165633,
+			"stop": 1777245165905,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

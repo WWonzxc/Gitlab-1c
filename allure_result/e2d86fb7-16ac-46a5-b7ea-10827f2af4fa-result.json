@@ -1,0 +1,47 @@
+{
+	"uuid": "e2d86fb7-16ac-46a5-b7ea-10827f2af4fa",
+	"historyId": "032_журналыдокументов_формаобъекта.feature_открытие формы журнала документов \"документы продаж\" (документыпродаж)_e0e2ddfc592d2063ed8d5d14f2e89e6a",
+	"name": "Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)",
+	"fullName": "032_журналыдокументов_формаобъекта.feature_открытие формы журнала документов \"документы продаж\" (документыпродаж)",
+	"testCaseId": "e0e2ddfc592d2063ed8d5d14f2e89e6a",
+	"start": 1778607006397,
+	"stop": 1778607006397,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

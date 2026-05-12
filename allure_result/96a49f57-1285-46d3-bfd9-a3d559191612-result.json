@@ -1,0 +1,118 @@
+{
+	"uuid": "96a49f57-1285-46d3-bfd9-a3d559191612",
+	"historyId": "012_справочники_формаобъекта.feature_открытие формы справочника \"исходящие письма\" (исходящиеписьма)_025310a77de0a5557335b1dfab2f28bb",
+	"name": "Открытие формы справочника \"Исходящие письма\" (ИсходящиеПисьма)",
+	"fullName": "012_справочники_формаобъекта.feature_открытие формы справочника \"исходящие письма\" (исходящиеписьма)",
+	"testCaseId": "025310a77de0a5557335b1dfab2f28bb",
+	"start": 1778604744400,
+	"stop": 1778604745371,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму справочника \"ИсходящиеПисьма\"",
+			"start": 1778604744799,
+			"stop": 1778604744806,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ИсходящиеПисьма"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778604744807,
+			"stop": 1778604745360,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778604745360,
+			"stop": 1778604745364,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778604745364,
+			"stop": 1778604745371,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы справочника \"Исходящие письма\" (ИсходящиеПисьма)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы справочника \"Исходящие письма\" (ИсходящиеПисьма)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

@@ -1,0 +1,118 @@
+{
+	"uuid": "222b6125-9bea-479d-b5fe-27ae9dbf3cac",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"журнал регистрации\" (журналрегистрации)_48f978bf2b904896722dea420403aa97",
+	"name": "Открытие формы обработки \"Журнал регистрации\" (ЖурналРегистрации)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"журнал регистрации\" (журналрегистрации)",
+	"testCaseId": "48f978bf2b904896722dea420403aa97",
+	"start": 1777325625994,
+	"stop": 1777325627849,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"ЖурналРегистрации\"",
+			"start": 1777325626806,
+			"stop": 1777325626810,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ЖурналРегистрации"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325626810,
+			"stop": 1777325627752,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325627752,
+			"stop": 1777325627755,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325627755,
+			"stop": 1777325627847,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Журнал регистрации\" (ЖурналРегистрации)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Журнал регистрации\" (ЖурналРегистрации)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

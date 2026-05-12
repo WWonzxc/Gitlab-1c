@@ -1,0 +1,47 @@
+{
+	"uuid": "3428cc15-5997-4967-9a75-46ea918f1279",
+	"historyId": "021_документы_формасписка.feature_открытие формы списка документа \"приход товара\" (приходтовара)_eda3485fa56e5ea5f6f5cb76eb03bc36",
+	"name": "Открытие формы списка документа \"Приход товара\" (ПриходТовара)",
+	"fullName": "021_документы_формасписка.feature_открытие формы списка документа \"приход товара\" (приходтовара)",
+	"testCaseId": "eda3485fa56e5ea5f6f5cb76eb03bc36",
+	"start": 1778607006206,
+	"stop": 1778607006206,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка документа \"Приход товара\" (ПриходТовара)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка документа \"Приход товара\" (ПриходТовара)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

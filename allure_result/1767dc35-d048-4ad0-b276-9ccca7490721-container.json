@@ -1,0 +1,42 @@
+{
+	"uuid": "8a994aff-fdea-4d67-849d-f6da4b6b3e40",
+	"name": "Контекст_Открытие формы списка регистра накопления \"Взаиморасчеты\" (Взаиморасчеты)",
+	"description": "",
+	"children": [
+		"1767dc35-d048-4ad0-b276-9ccca7490721"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604921218,
+			"stop": 1778604921360,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604921360,
+			"stop": 1778604921659,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

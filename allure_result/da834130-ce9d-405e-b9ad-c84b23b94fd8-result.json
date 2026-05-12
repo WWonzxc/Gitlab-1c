@@ -1,0 +1,47 @@
+{
+	"uuid": "da834130-ce9d-405e-b9ad-c84b23b94fd8",
+	"historyId": "042_отчеты_формаобъекта.feature_открытие формы отчета \"остатки товаров\" (остаткитоваровнаскладахмобильный)_e39b957561a04c44ab33c2585eed4027",
+	"name": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)",
+	"fullName": "042_отчеты_формаобъекта.feature_открытие формы отчета \"остатки товаров\" (остаткитоваровнаскладахмобильный)",
+	"testCaseId": "e39b957561a04c44ab33c2585eed4027",
+	"start": 1778607006491,
+	"stop": 1778607006491,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

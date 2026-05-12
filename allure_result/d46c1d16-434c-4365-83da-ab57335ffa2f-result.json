@@ -1,0 +1,118 @@
+{
+	"uuid": "d46c1d16-434c-4365-83da-ab57335ffa2f",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"управление агрегатами продаж\" (управлениеагрегатамипродаж)_b8563c49ba9a805e4c9518a148c107a6",
+	"name": "Открытие формы обработки \"Управление агрегатами продаж\" (УправлениеАгрегатамиПродаж)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"управление агрегатами продаж\" (управлениеагрегатамипродаж)",
+	"testCaseId": "b8563c49ba9a805e4c9518a148c107a6",
+	"start": 1777325634180,
+	"stop": 1777325634899,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"УправлениеАгрегатамиПродаж\"",
+			"start": 1777325634591,
+			"stop": 1777325634596,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "УправлениеАгрегатамиПродаж"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325634596,
+			"stop": 1777325634891,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325634891,
+			"stop": 1777325634894,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325634894,
+			"stop": 1777325634899,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Управление агрегатами продаж\" (УправлениеАгрегатамиПродаж)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Управление агрегатами продаж\" (УправлениеАгрегатамиПродаж)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

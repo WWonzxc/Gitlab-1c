@@ -1,0 +1,47 @@
+{
+	"uuid": "f5e61f2a-d3d8-492b-8fa7-1c6c4b440d94",
+	"historyId": "013_справочники_запись.feature_запись элемента справочника \"исходящие письма\" (исходящиеписьма)_e4473aad9622a0b75192905811178740",
+	"name": "Запись элемента справочника \"Исходящие письма\" (ИсходящиеПисьма)",
+	"fullName": "013_справочники_запись.feature_запись элемента справочника \"исходящие письма\" (исходящиеписьма)",
+	"testCaseId": "e4473aad9622a0b75192905811178740",
+	"start": 1778607006157,
+	"stop": 1778607006157,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента справочника \"Исходящие письма\" (ИсходящиеПисьма)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента справочника \"Исходящие письма\" (ИсходящиеПисьма)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

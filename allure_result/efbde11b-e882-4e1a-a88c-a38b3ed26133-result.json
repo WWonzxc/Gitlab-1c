@@ -1,0 +1,118 @@
+{
+	"uuid": "efbde11b-e882-4e1a-a88c-a38b3ed26133",
+	"historyId": "032_журналыдокументов_формаобъекта.feature_открытие формы журнала документов \"финансовые документы\" (финансовыедокументы)_76ed37def99f04c0b5ecd1337824998d",
+	"name": "Открытие формы журнала документов \"Финансовые документы\" (ФинансовыеДокументы)",
+	"fullName": "032_журналыдокументов_формаобъекта.feature_открытие формы журнала документов \"финансовые документы\" (финансовыедокументы)",
+	"testCaseId": "76ed37def99f04c0b5ecd1337824998d",
+	"start": 1777325619639,
+	"stop": 1777325620758,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму журнала документов \"ФинансовыеДокументы\"",
+			"start": 1777325620042,
+			"stop": 1777325620061,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ФинансовыеДокументы"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325620062,
+			"stop": 1777325620751,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325620751,
+			"stop": 1777325620754,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325620754,
+			"stop": 1777325620758,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы журнала документов \"Финансовые документы\" (ФинансовыеДокументы)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы журнала документов \"Финансовые документы\" (ФинансовыеДокументы)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

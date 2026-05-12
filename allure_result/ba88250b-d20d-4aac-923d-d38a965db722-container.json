@@ -1,0 +1,42 @@
+{
+	"uuid": "29730782-b035-4891-8daa-acac2a6233df",
+	"name": "Контекст_Открытие формы документа \"Поступление денег\" (ПоступлениеДенег)",
+	"description": "",
+	"children": [
+		"ba88250b-d20d-4aac-923d-d38a965db722"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245156704,
+			"stop": 1777245156780,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245156780,
+			"stop": 1777245156916,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

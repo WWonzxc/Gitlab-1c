@@ -1,0 +1,118 @@
+{
+	"uuid": "db76fa9c-c5a7-446f-b946-a6c3635f42c4",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"удаление помеченных объектов\" (удалениепомеченныхобъектов)_b70fa5925f3b7bf4cda825b8b060d7d8",
+	"name": "Открытие формы обработки \"Удаление помеченных объектов\" (УдалениеПомеченныхОбъектов)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"удаление помеченных объектов\" (удалениепомеченныхобъектов)",
+	"testCaseId": "b70fa5925f3b7bf4cda825b8b060d7d8",
+	"start": 1777325633166,
+	"stop": 1777325633994,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"УдалениеПомеченныхОбъектов\"",
+			"start": 1777325633577,
+			"stop": 1777325633581,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "УдалениеПомеченныхОбъектов"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325633581,
+			"stop": 1777325633985,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325633985,
+			"stop": 1777325633989,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325633989,
+			"stop": 1777325633994,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Удаление помеченных объектов\" (УдалениеПомеченныхОбъектов)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Удаление помеченных объектов\" (УдалениеПомеченныхОбъектов)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

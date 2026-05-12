@@ -1,0 +1,42 @@
+{
+	"uuid": "ce45c85e-f3c1-4e19-8532-2b4de341794f",
+	"name": "Контекст_Запись элемента справочника \"Настройки торгового оборудования\" (НастройкиТорговогоОборудования)",
+	"description": "",
+	"children": [
+		"25aa63b6-1025-4f28-8f57-87f4821e9970"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325524689,
+			"stop": 1777325524790,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325524790,
+			"stop": 1777325524897,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

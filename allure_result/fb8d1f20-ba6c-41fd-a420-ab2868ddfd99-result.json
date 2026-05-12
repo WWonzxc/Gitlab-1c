@@ -1,0 +1,47 @@
+{
+	"uuid": "fb8d1f20-ba6c-41fd-a420-ab2868ddfd99",
+	"historyId": "013_справочники_запись.feature_запись элемента справочника \"расчетные счета\" (расчетныесчета)_192b202c396ca6179cdf3efcbb240c92",
+	"name": "Запись элемента справочника \"Расчетные счета\" (РасчетныеСчета)",
+	"fullName": "013_справочники_запись.feature_запись элемента справочника \"расчетные счета\" (расчетныесчета)",
+	"testCaseId": "192b202c396ca6179cdf3efcbb240c92",
+	"start": 1778607006109,
+	"stop": 1778607006109,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента справочника \"Расчетные счета\" (РасчетныеСчета)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента справочника \"Расчетные счета\" (РасчетныеСчета)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

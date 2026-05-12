@@ -1,0 +1,42 @@
+{
+	"uuid": "2f221b6d-950c-4449-9642-61e6c70c0379",
+	"name": "Контекст_Открытие формы документа \"Заказ\" (Заказ)",
+	"description": "",
+	"children": [
+		"58359401-88f2-4b9c-8555-0868541199c9"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325594227,
+			"stop": 1777325594281,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325594439,
+			"stop": 1777325594645,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

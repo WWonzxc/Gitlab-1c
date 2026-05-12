@@ -1,0 +1,42 @@
+{
+	"uuid": "ebcd3bdc-e311-451c-ae99-6a47d6433abe",
+	"name": "Контекст_Запись элемента справочника \"Расчетные счета контрагентов\" (РасчетныеСчетаКонтрагентов)",
+	"description": "",
+	"children": [
+		"c2e5f7f6-b35e-4696-8365-5a9c3151eb83"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245106226,
+			"stop": 1777245106304,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245106304,
+			"stop": 1777245106440,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "1e5c37d1-6922-4b07-a0f6-95f46653d07e",
+	"name": "Контекст_Запись элемента документа \"Поступление денег\" (ПоступлениеДенег)",
+	"description": "",
+	"children": [
+		"8648b04c-e9ae-4431-a816-b6c204ede886"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325609367,
+			"stop": 1777325609444,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325609444,
+			"stop": 1777325609579,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

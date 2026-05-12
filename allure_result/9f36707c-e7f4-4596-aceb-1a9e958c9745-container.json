@@ -1,0 +1,42 @@
+{
+	"uuid": "399f4fd2-230b-470a-bb72-e089a21d3489",
+	"name": "Контекст_Запись элемента справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)",
+	"description": "",
+	"children": [
+		"9f36707c-e7f4-4596-aceb-1a9e958c9745"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325583266,
+			"stop": 1777325583422,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325583423,
+			"stop": 1777325583540,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

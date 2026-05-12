@@ -1,0 +1,42 @@
+{
+	"uuid": "e85b7a5d-b0ae-47ff-9c3e-9e93dce30832",
+	"name": "Контекст_Запись элемента справочника \"Склады\" (Склады)",
+	"description": "",
+	"children": [
+		"0b4da0ff-1556-4c72-8ef0-45ed2499eee6"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778606928193,
+			"stop": 1778606928294,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778606928295,
+			"stop": 1778606928428,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

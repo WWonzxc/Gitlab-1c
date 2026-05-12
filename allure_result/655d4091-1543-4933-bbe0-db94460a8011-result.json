@@ -1,0 +1,47 @@
+{
+	"uuid": "655d4091-1543-4933-bbe0-db94460a8011",
+	"historyId": "013_справочники_запись.feature_запись элемента справочника \"варианты отчетов\" (хранилищевариантовотчетов)_dff4ca497512cb169f9c97eedf1716bf",
+	"name": "Запись элемента справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)",
+	"fullName": "013_справочники_запись.feature_запись элемента справочника \"варианты отчетов\" (хранилищевариантовотчетов)",
+	"testCaseId": "dff4ca497512cb169f9c97eedf1716bf",
+	"start": 1778607006168,
+	"stop": 1778607006168,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

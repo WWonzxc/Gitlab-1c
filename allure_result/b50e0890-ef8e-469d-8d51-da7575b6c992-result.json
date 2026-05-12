@@ -1,0 +1,118 @@
+{
+	"uuid": "b50e0890-ef8e-469d-8d51-da7575b6c992",
+	"historyId": "011_справочники_формасписка.feature_открытие формы списка справочника \"хранимые файлы\" (хранимыефайлы)_b3b647d409f4d9d20d4e0aa9b200eb0c",
+	"name": "Открытие формы списка справочника \"Хранимые файлы\" (ХранимыеФайлы)",
+	"fullName": "011_справочники_формасписка.feature_открытие формы списка справочника \"хранимые файлы\" (хранимыефайлы)",
+	"testCaseId": "b3b647d409f4d9d20d4e0aa9b200eb0c",
+	"start": 1777325455552,
+	"stop": 1777325456457,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму списка справочника \"ХранимыеФайлы\"",
+			"start": 1777325455993,
+			"stop": 1777325456000,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ХранимыеФайлы"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325456000,
+			"stop": 1777325456449,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325456449,
+			"stop": 1777325456453,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325456453,
+			"stop": 1777325456457,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка справочника \"Хранимые файлы\" (ХранимыеФайлы)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка справочника \"Хранимые файлы\" (ХранимыеФайлы)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

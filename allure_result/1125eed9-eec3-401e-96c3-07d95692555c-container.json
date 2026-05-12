@@ -1,0 +1,42 @@
+{
+	"uuid": "79066caa-3c35-4074-a1db-4b4806871bd9",
+	"name": "Контекст_Запись элемента справочника \"Виды цен\" (ВидыЦен)",
+	"description": "",
+	"children": [
+		"1125eed9-eec3-401e-96c3-07d95692555c"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325478230,
+			"stop": 1777325478291,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325478292,
+			"stop": 1777325478454,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

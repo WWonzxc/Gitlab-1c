@@ -1,0 +1,118 @@
+{
+	"uuid": "83bfff3b-1be1-451d-8f47-f35d02ad1a59",
+	"historyId": "011_справочники_формасписка.feature_открытие формы списка справочника \"контрагенты\" (контрагенты)_550f38252df741f24d7e14f2eddf3ebe",
+	"name": "Открытие формы списка справочника \"Контрагенты\" (Контрагенты)",
+	"fullName": "011_справочники_формасписка.feature_открытие формы списка справочника \"контрагенты\" (контрагенты)",
+	"testCaseId": "550f38252df741f24d7e14f2eddf3ebe",
+	"start": 1778604718846,
+	"stop": 1778604731969,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму списка справочника \"Контрагенты\"",
+			"start": 1778604730780,
+			"stop": 1778604731021,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "Контрагенты"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778604731022,
+			"stop": 1778604731707,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778604731707,
+			"stop": 1778604731962,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778604731962,
+			"stop": 1778604731969,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка справочника \"Контрагенты\" (Контрагенты)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка справочника \"Контрагенты\" (Контрагенты)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

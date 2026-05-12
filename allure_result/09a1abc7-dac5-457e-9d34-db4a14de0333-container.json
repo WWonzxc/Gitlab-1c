@@ -1,0 +1,42 @@
+{
+	"uuid": "b5e6c4d6-bd3e-407e-81e5-cb3bcba96524",
+	"name": "Контекст_Открытие формы отчета \"Продажи\" (ДашбордПродажи)",
+	"description": "",
+	"children": [
+		"09a1abc7-dac5-457e-9d34-db4a14de0333"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325621059,
+			"stop": 1777325621125,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325621125,
+			"stop": 1777325621263,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "27123b18-8f7f-4daf-b8ca-f162a6457014",
+	"name": "Контекст_Открытие формы журнала документов \"Документы продаж\" (ДокументыПродаж)",
+	"description": "",
+	"children": [
+		"093f04b6-701f-43fc-9cc5-59e7dec46498"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604895141,
+			"stop": 1778604895229,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604895230,
+			"stop": 1778604895389,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

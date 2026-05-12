@@ -1,0 +1,42 @@
+{
+	"uuid": "56c0aee2-e1c9-4fe6-9740-32a874ae5cec",
+	"name": "Контекст_Открытие формы обработки \"Управление полнотекстовым поиском\" (УправлениеПолнотекстовымПоиском)",
+	"description": "",
+	"children": [
+		"704c4faa-f8f7-4f64-8f46-8bd227e758d2"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604913058,
+			"stop": 1778604913122,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604913122,
+			"stop": 1778604913251,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

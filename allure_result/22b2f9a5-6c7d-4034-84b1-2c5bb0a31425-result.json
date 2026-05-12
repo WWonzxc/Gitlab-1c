@@ -1,0 +1,118 @@
+{
+	"uuid": "22b2f9a5-6c7d-4034-84b1-2c5bb0a31425",
+	"historyId": "011_справочники_формасписка.feature_открытие формы списка справочника \"встречи\" (встречи)_a452b93eb7ed3ac7f11d711953f24cd9",
+	"name": "Открытие формы списка справочника \"Встречи\" (Встречи)",
+	"fullName": "011_справочники_формасписка.feature_открытие формы списка справочника \"встречи\" (встречи)",
+	"testCaseId": "a452b93eb7ed3ac7f11d711953f24cd9",
+	"start": 1778604735249,
+	"stop": 1778604736073,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму списка справочника \"Встречи\"",
+			"start": 1778604735655,
+			"stop": 1778604735659,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "Встречи"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778604735659,
+			"stop": 1778604736064,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778604736065,
+			"stop": 1778604736068,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778604736068,
+			"stop": 1778604736073,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка справочника \"Встречи\" (Встречи)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка справочника \"Встречи\" (Встречи)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

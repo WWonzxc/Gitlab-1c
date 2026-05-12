@@ -1,0 +1,42 @@
+{
+	"uuid": "5e8d2234-7833-41f3-bcfd-8f48c449bdb5",
+	"name": "Контекст_Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)",
+	"description": "",
+	"children": [
+		"8f160243-ea70-4fac-973c-b6ed12683e46"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325622943,
+			"stop": 1777325623011,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325623011,
+			"stop": 1777325623159,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "1b830cc4-d9ee-4014-b665-57370b3556bb",
+	"name": "Контекст_Открытие формы обработки \"Административный сервис\" (АдминистративныйСервис)",
+	"description": "",
+	"children": [
+		"cf7a10bc-6976-4efe-9c9c-c0a389754cf0"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604900657,
+			"stop": 1778604900725,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604900726,
+			"stop": 1778604900863,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

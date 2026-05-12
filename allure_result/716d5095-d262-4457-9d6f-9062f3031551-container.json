@@ -1,0 +1,42 @@
+{
+	"uuid": "d8d86b6b-a786-4c45-bff5-7aecb1540ceb",
+	"name": "Контекст_Открытие формы обработки \"Управление настройками форм\" (УправлениеНастройкамиФорм)",
+	"description": "",
+	"children": [
+		"716d5095-d262-4457-9d6f-9062f3031551"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604911828,
+			"stop": 1778604911901,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604911902,
+			"stop": 1778604912037,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

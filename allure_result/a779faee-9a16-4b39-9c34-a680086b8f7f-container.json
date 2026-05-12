@@ -1,0 +1,42 @@
+{
+	"uuid": "f6f4aee9-8424-4d3a-8729-a3bfc6266205",
+	"name": "Контекст_Открытие формы справочника \"Встречи\" (Встречи)",
+	"description": "",
+	"children": [
+		"a779faee-9a16-4b39-9c34-a680086b8f7f"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325467364,
+			"stop": 1777325467422,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325467422,
+			"stop": 1777325467570,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

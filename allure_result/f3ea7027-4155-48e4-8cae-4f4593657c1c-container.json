@@ -1,0 +1,42 @@
+{
+	"uuid": "b1c2bc67-2e90-4dac-b831-d555006eaa1e",
+	"name": "Контекст_Запись элемента справочника \"Мобильные устройства\" (МобильныеУстройства)",
+	"description": "",
+	"children": [
+		"f3ea7027-4155-48e4-8cae-4f4593657c1c"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778606988343,
+			"stop": 1778606988537,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778606988538,
+			"stop": 1778606988754,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

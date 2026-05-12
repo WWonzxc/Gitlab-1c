@@ -1,0 +1,42 @@
+{
+	"uuid": "c6299b54-106d-4b29-938a-10b3248afffb",
+	"name": "Контекст_Открытие формы обработки \"Демонстрация возможностей диаграмм\" (ДемонстрацияВозможностейДиаграмм)",
+	"description": "",
+	"children": [
+		"18aa066e-f6f4-499e-a633-a51c5bd2efd1"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245184204,
+			"stop": 1777245184285,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245184285,
+			"stop": 1777245184471,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

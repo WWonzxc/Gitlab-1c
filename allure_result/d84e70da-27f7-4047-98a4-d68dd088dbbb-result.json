@@ -1,0 +1,118 @@
+{
+	"uuid": "d84e70da-27f7-4047-98a4-d68dd088dbbb",
+	"historyId": "012_справочники_формаобъекта.feature_открытие формы справочника \"хранимые файлы\" (хранимыефайлы)_59bf9383e89bcb626eaeb6561e4df852",
+	"name": "Открытие формы справочника \"Хранимые файлы\" (ХранимыеФайлы)",
+	"fullName": "012_справочники_формаобъекта.feature_открытие формы справочника \"хранимые файлы\" (хранимыефайлы)",
+	"testCaseId": "59bf9383e89bcb626eaeb6561e4df852",
+	"start": 1778604740742,
+	"stop": 1778604741719,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму справочника \"ХранимыеФайлы\"",
+			"start": 1778604741346,
+			"stop": 1778604741350,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ХранимыеФайлы"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778604741350,
+			"stop": 1778604741709,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778604741710,
+			"stop": 1778604741713,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778604741714,
+			"stop": 1778604741719,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы справочника \"Хранимые файлы\" (ХранимыеФайлы)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы справочника \"Хранимые файлы\" (ХранимыеФайлы)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

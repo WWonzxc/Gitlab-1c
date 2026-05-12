@@ -1,0 +1,118 @@
+{
+	"uuid": "09a1abc7-dac5-457e-9d34-db4a14de0333",
+	"historyId": "042_отчеты_формаобъекта.feature_открытие формы отчета \"продажи\" (дашбордпродажи)_e0717ec99344b35f8bf0d39aeccedf70",
+	"name": "Открытие формы отчета \"Продажи\" (ДашбордПродажи)",
+	"fullName": "042_отчеты_формаобъекта.feature_открытие формы отчета \"продажи\" (дашбордпродажи)",
+	"testCaseId": "e0717ec99344b35f8bf0d39aeccedf70",
+	"start": 1777325621058,
+	"stop": 1777325621741,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму отчета \"ДашбордПродажи\"",
+			"start": 1777325621463,
+			"stop": 1777325621470,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ДашбордПродажи"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325621471,
+			"stop": 1777325621723,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325621723,
+			"stop": 1777325621726,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325621726,
+			"stop": 1777325621741,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы отчета \"Продажи\" (ДашбордПродажи)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы отчета \"Продажи\" (ДашбордПродажи)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

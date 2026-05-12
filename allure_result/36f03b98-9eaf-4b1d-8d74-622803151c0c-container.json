@@ -1,0 +1,42 @@
+{
+	"uuid": "39bd2322-483e-4cbd-afe9-7bf9d475c184",
+	"name": "Контекст_Запись элемента документа \"Приход товара\" (ПриходТовара)",
+	"description": "",
+	"children": [
+		"36f03b98-9eaf-4b1d-8d74-622803151c0c"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245172221,
+			"stop": 1777245172295,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245172295,
+			"stop": 1777245172432,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

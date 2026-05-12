@@ -1,0 +1,42 @@
+{
+	"uuid": "2115decd-c67d-465d-9eb4-98137ef9f728",
+	"name": "Контекст_Открытие формы документа \"Оплата\" (Оплата)",
+	"description": "",
+	"children": [
+		"286f80fa-ec1d-4361-b722-348bd9a2cc35"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245155891,
+			"stop": 1777245155972,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245155972,
+			"stop": 1777245156094,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

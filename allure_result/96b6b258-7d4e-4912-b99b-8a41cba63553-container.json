@@ -1,0 +1,42 @@
+{
+	"uuid": "8607b86d-0d37-418e-ab1e-ace27f097f5e",
+	"name": "Контекст_Открытие формы обработки \"Управление обсуждениями\" (УправлениеСистемойВзаимодействия)",
+	"description": "",
+	"children": [
+		"96b6b258-7d4e-4912-b99b-8a41cba63553"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245195689,
+			"stop": 1777245195759,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245195759,
+			"stop": 1777245195892,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

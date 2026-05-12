@@ -1,0 +1,42 @@
+{
+	"uuid": "4a06f502-9ea7-49e5-b78d-cfbc67fb4a12",
+	"name": "Контекст_Открытие формы справочника \"Пользователи\" (Пользователи)",
+	"description": "",
+	"children": [
+		"7db9d498-1497-4995-a8f1-377586151204"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245035968,
+			"stop": 1777245036043,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245036043,
+			"stop": 1777245036170,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

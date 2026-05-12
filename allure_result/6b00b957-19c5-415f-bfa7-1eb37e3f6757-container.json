@@ -1,0 +1,42 @@
+{
+	"uuid": "f4fac268-4b56-4a16-bddc-4713cea36a35",
+	"name": "Контекст_Открытие формы справочника \"Валюты\" (Валюты)",
+	"description": "",
+	"children": [
+		"6b00b957-19c5-415f-bfa7-1eb37e3f6757"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778606914120,
+			"stop": 1778606914218,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778606914218,
+			"stop": 1778606914332,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

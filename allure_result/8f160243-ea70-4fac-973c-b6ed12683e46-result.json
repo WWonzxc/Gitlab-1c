@@ -1,0 +1,118 @@
+{
+	"uuid": "8f160243-ea70-4fac-973c-b6ed12683e46",
+	"historyId": "042_отчеты_формаобъекта.feature_открытие формы отчета \"остатки товаров\" (остаткитоваровнаскладахмобильный)_e39b957561a04c44ab33c2585eed4027",
+	"name": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)",
+	"fullName": "042_отчеты_формаобъекта.feature_открытие формы отчета \"остатки товаров\" (остаткитоваровнаскладахмобильный)",
+	"testCaseId": "e39b957561a04c44ab33c2585eed4027",
+	"start": 1777325622942,
+	"stop": 1777325623658,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму отчета \"ОстаткиТоваровНаСкладахМобильный\"",
+			"start": 1777325623359,
+			"stop": 1777325623362,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ОстаткиТоваровНаСкладахМобильный"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325623362,
+			"stop": 1777325623647,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325623647,
+			"stop": 1777325623651,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325623651,
+			"stop": 1777325623658,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы отчета \"Остатки товаров\" (ОстаткиТоваровНаСкладахМобильный)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

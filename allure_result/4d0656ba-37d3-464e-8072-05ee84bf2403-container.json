@@ -1,0 +1,42 @@
+{
+	"uuid": "6edae433-a0a3-43c0-959d-38c9a9a93b33",
+	"name": "Контекст_Открытие формы справочника \"Организации\" (Организации)",
+	"description": "",
+	"children": [
+		"4d0656ba-37d3-464e-8072-05ee84bf2403"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245035153,
+			"stop": 1777245035227,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245035227,
+			"stop": 1777245035363,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

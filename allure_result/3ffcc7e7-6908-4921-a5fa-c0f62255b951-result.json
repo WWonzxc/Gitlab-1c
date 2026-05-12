@@ -1,0 +1,47 @@
+{
+	"uuid": "3ffcc7e7-6908-4921-a5fa-c0f62255b951",
+	"historyId": "091_регистрысведений_формасписка.feature_открытие формы списка регистра сведений \"цены товаров\" (ценытоваров)_e6baa43278d534e132453cacabcdb12c",
+	"name": "Открытие формы списка регистра сведений \"Цены товаров\" (ЦеныТоваров)",
+	"fullName": "091_регистрысведений_формасписка.feature_открытие формы списка регистра сведений \"цены товаров\" (ценытоваров)",
+	"testCaseId": "e6baa43278d534e132453cacabcdb12c",
+	"start": 1778607006717,
+	"stop": 1778607006717,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка регистра сведений \"Цены товаров\" (ЦеныТоваров)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка регистра сведений \"Цены товаров\" (ЦеныТоваров)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "f6be44f0-1ea1-406b-8b0b-86e23f3aae2b",
+	"name": "Контекст_Запись элемента группы справочника \"Товары\" (Товары)",
+	"description": "",
+	"children": [
+		"d83cf187-efca-4cd6-9ece-ccf6d7f1b609"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604794170,
+			"stop": 1778604794238,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604794238,
+			"stop": 1778604794387,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

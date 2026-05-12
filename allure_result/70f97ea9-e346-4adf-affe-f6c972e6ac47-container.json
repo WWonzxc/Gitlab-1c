@@ -1,0 +1,42 @@
+{
+	"uuid": "38939870-781f-47fc-a8ab-caa8075f6fec",
+	"name": "Контекст_Запись элемента справочника \"Почтовые вложения\" (ПочтовыеВложения)",
+	"description": "",
+	"children": [
+		"70f97ea9-e346-4adf-affe-f6c972e6ac47"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245102164,
+			"stop": 1777245102243,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245102243,
+			"stop": 1777245102370,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

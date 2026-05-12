@@ -1,0 +1,118 @@
+{
+	"uuid": "7022db1a-1bbd-4850-8002-2f22ad508703",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"проведение документов\" (проведениедокументов)_8119f800120f3cadd4dd0ea3cd95a546",
+	"name": "Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"проведение документов\" (проведениедокументов)",
+	"testCaseId": "8119f800120f3cadd4dd0ea3cd95a546",
+	"start": 1777325629055,
+	"stop": 1777325629870,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"ПроведениеДокументов\"",
+			"start": 1777325629470,
+			"stop": 1777325629475,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ПроведениеДокументов"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325629476,
+			"stop": 1777325629862,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325629863,
+			"stop": 1777325629866,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325629866,
+			"stop": 1777325629870,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "5fb191f8-5020-4f99-8948-de0412f6c010",
+	"name": "Контекст_Запись элемента справочника \"Расчетные счета\" (РасчетныеСчета)",
+	"description": "",
+	"children": [
+		"a1eb7ee8-2680-4b17-a1c0-6815a6994f32"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325534493,
+			"stop": 1777325534572,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325534573,
+			"stop": 1777325534706,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

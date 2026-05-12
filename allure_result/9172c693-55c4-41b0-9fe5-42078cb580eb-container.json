@@ -1,0 +1,42 @@
+{
+	"uuid": "ac5d0601-1b70-4ae3-8113-5cc56825679b",
+	"name": "Контекст_Открытие формы обработки \"Электронная почта\" (ЭлектроннаяПочта)",
+	"description": "",
+	"children": [
+		"9172c693-55c4-41b0-9fe5-42078cb580eb"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245196501,
+			"stop": 1777245196572,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245196572,
+			"stop": 1777245196708,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "4a6080a1-b0b8-4435-8e23-5a7634d1acb5",
+	"name": "Контекст_Открытие формы журнала документов \"Финансовые документы\" (ФинансовыеДокументы)",
+	"description": "",
+	"children": [
+		"92a8fffe-7b50-4a4c-98cd-f3820a5a0378"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604896562,
+			"stop": 1778604896628,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604896628,
+			"stop": 1778604896829,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

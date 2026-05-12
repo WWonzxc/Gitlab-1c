@@ -1,0 +1,42 @@
+{
+	"uuid": "cf708ce0-53aa-4c1f-8ce3-bd08b052c9f3",
+	"name": "Контекст_Запись элемента справочника \"Хранимые файлы\" (ХранимыеФайлы)",
+	"description": "",
+	"children": [
+		"699f8692-1815-4507-bdcf-1d3edee25b2f"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325527328,
+			"stop": 1777325527405,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325527405,
+			"stop": 1777325527532,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

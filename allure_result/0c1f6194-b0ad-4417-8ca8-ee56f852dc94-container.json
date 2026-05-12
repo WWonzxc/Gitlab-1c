@@ -1,0 +1,42 @@
+{
+	"uuid": "46ef119c-72ff-414a-adc5-b3ff041d1cb0",
+	"name": "Контекст_Открытие формы обработки \"Активные пользователи\" (СписокАктивныхПользователей)",
+	"description": "",
+	"children": [
+		"0c1f6194-b0ad-4417-8ca8-ee56f852dc94"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325632147,
+			"stop": 1777325632217,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325632217,
+			"stop": 1777325632352,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

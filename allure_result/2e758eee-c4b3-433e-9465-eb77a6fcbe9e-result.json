@@ -1,0 +1,47 @@
+{
+	"uuid": "2e758eee-c4b3-433e-9465-eb77a6fcbe9e",
+	"historyId": "023_документы_запись.feature_запись элемента документа \"оплата\" (оплата)_64829b72e5c2206e52124598e5ccb8dc",
+	"name": "Запись элемента документа \"Оплата\" (Оплата)",
+	"fullName": "023_документы_запись.feature_запись элемента документа \"оплата\" (оплата)",
+	"testCaseId": "64829b72e5c2206e52124598e5ccb8dc",
+	"start": 1778607006341,
+	"stop": 1778607006341,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента документа \"Оплата\" (Оплата)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента документа \"Оплата\" (Оплата)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

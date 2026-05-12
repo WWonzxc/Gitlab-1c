@@ -1,0 +1,42 @@
+{
+	"uuid": "5b1850f1-1a86-4818-909b-62132d13e05e",
+	"name": "Контекст_Запись элемента плана видов характеристик \"Виды характеристик\" (ВидыХарактеристик)",
+	"description": "",
+	"children": [
+		"230b5691-3c43-4c4b-a4fc-8fe16a0943ae"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325639563,
+			"stop": 1777325639695,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325639695,
+			"stop": 1777325639875,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

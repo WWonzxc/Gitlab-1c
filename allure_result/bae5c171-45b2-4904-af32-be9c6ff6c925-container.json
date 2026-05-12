@@ -1,0 +1,42 @@
+{
+	"uuid": "ecaea74a-457e-4e10-bb42-89cf3a95e151",
+	"name": "Контекст_Запись элемента справочника \"Регионы\" (Регионы)",
+	"description": "",
+	"children": [
+		"bae5c171-45b2-4904-af32-be9c6ff6c925"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604746429,
+			"stop": 1778604746494,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604746494,
+			"stop": 1778604746634,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

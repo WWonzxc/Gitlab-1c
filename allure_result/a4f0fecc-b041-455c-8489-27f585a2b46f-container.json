@@ -1,0 +1,42 @@
+{
+	"uuid": "192c9887-774d-47b2-ab02-9edf3326f745",
+	"name": "Контекст_Запись элемента справочника \"Банки\" (Банки)",
+	"description": "",
+	"children": [
+		"a4f0fecc-b041-455c-8489-27f585a2b46f"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778606924286,
+			"stop": 1778606924403,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778606924404,
+			"stop": 1778606924520,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

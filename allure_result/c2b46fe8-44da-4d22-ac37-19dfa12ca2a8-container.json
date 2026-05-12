@@ -1,0 +1,42 @@
+{
+	"uuid": "6892ff2f-3d19-4c5e-8a02-8f841c1d7f13",
+	"name": "Контекст_Запись элемента справочника \"Контрагенты\" (Контрагенты)",
+	"description": "",
+	"children": [
+		"c2b46fe8-44da-4d22-ac37-19dfa12ca2a8"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604791126,
+			"stop": 1778604791229,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604791229,
+			"stop": 1778604791536,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

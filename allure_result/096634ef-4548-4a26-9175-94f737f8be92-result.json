@@ -1,0 +1,47 @@
+{
+	"uuid": "096634ef-4548-4a26-9175-94f737f8be92",
+	"historyId": "022_документы_формаобъекта.feature_открытие формы документа \"оплата\" (оплата)_33b90889aaa8c9a13a7a9c4e5085a2b2",
+	"name": "Открытие формы документа \"Оплата\" (Оплата)",
+	"fullName": "022_документы_формаобъекта.feature_открытие формы документа \"оплата\" (оплата)",
+	"testCaseId": "33b90889aaa8c9a13a7a9c4e5085a2b2",
+	"start": 1778607006259,
+	"stop": 1778607006259,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы документа \"Оплата\" (Оплата)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы документа \"Оплата\" (Оплата)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

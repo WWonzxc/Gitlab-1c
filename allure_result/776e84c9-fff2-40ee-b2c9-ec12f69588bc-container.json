@@ -1,0 +1,42 @@
+{
+	"uuid": "97092d04-3d52-48f4-a436-9508a2ac6ae7",
+	"name": "Контекст_Открытие формы справочника \"Исходящие письма\" (ИсходящиеПисьма)",
+	"description": "",
+	"children": [
+		"776e84c9-fff2-40ee-b2c9-ec12f69588bc"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778606917167,
+			"stop": 1778606917265,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778606917265,
+			"stop": 1778606917376,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

@@ -1,0 +1,118 @@
+{
+	"uuid": "d50673e1-0cf6-4c5d-8e8f-94386e13dfab",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"настройки пользователя\" (настройкипользователя)_d214f317eb3823a4b8c733ce9f5153a0",
+	"name": "Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"настройки пользователя\" (настройкипользователя)",
+	"testCaseId": "d214f317eb3823a4b8c733ce9f5153a0",
+	"start": 1778604904312,
+	"stop": 1778604905029,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"НастройкиПользователя\"",
+			"start": 1778604904717,
+			"stop": 1778604904726,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "НастройкиПользователя"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778604904726,
+			"stop": 1778604905018,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778604905019,
+			"stop": 1778604905024,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778604905024,
+			"stop": 1778604905029,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

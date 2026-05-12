@@ -1,0 +1,42 @@
+{
+	"uuid": "0ceb7c43-f23b-4e10-b269-86f288290895",
+	"name": "Контекст_Запись элемента документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)",
+	"description": "",
+	"children": [
+		"2005777f-c225-49c1-81b6-7288f96060fd"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245163276,
+			"stop": 1777245163289,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245163289,
+			"stop": 1777245163479,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

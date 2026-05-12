@@ -1,0 +1,42 @@
+{
+	"uuid": "2e81f5e9-fded-4eef-871f-1cd35d2f06e6",
+	"name": "Контекст_Открытие формы справочника \"Хранимые файлы\" (ХранимыеФайлы)",
+	"description": "",
+	"children": [
+		"9f6f3b4f-0a05-4727-bcdf-5d4ce40fbb01"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325462900,
+			"stop": 1777325462966,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325462966,
+			"stop": 1777325463102,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "6532e28a-24d4-402f-bff6-3811ee2a4c48",
+	"name": "Контекст_Запись элемента документа \"Расход товара\" (РасходТовара)",
+	"description": "",
+	"children": [
+		"d66f0149-38bf-428e-b47b-72c7c88529e4"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245175266,
+			"stop": 1777245175337,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245175337,
+			"stop": 1777245175480,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

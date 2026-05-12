@@ -1,0 +1,42 @@
+{
+	"uuid": "4e76fdd9-e42d-4cda-96f2-070838959f2b",
+	"name": "Контекст_Запись элемента справочника \"Валюты\" (Валюты)",
+	"description": "",
+	"children": [
+		"1a20e054-894e-4a36-8f00-0cefeefc437f"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325530226,
+			"stop": 1777325530332,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325530332,
+			"stop": 1777325530637,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

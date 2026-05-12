@@ -1,0 +1,47 @@
+{
+	"uuid": "c65fc99c-3511-417f-a4f3-97871c4e0dcb",
+	"historyId": "013_справочники_запись.feature_запись элемента справочника \"организации\" (организации)_3499d403e7774216eccae3fc4a0cd3a9",
+	"name": "Запись элемента справочника \"Организации\" (Организации)",
+	"fullName": "013_справочники_запись.feature_запись элемента справочника \"организации\" (организации)",
+	"testCaseId": "3499d403e7774216eccae3fc4a0cd3a9",
+	"start": 1778607006134,
+	"stop": 1778607006134,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента справочника \"Организации\" (Организации)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента справочника \"Организации\" (Организации)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

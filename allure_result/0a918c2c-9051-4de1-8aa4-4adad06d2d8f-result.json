@@ -1,0 +1,47 @@
+{
+	"uuid": "0a918c2c-9051-4de1-8aa4-4adad06d2d8f",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"редактирование цен\" (редактированиецен)_4d9ca045f85f71a53c704938711308db",
+	"name": "Открытие формы обработки \"Редактирование цен\" (РедактированиеЦен)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"редактирование цен\" (редактированиецен)",
+	"testCaseId": "4d9ca045f85f71a53c704938711308db",
+	"start": 1778607006590,
+	"stop": 1778607006590,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Редактирование цен\" (РедактированиеЦен)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Редактирование цен\" (РедактированиеЦен)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

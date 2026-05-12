@@ -1,0 +1,47 @@
+{
+	"uuid": "f83120c5-6f63-4908-9528-4ecf4f1749ee",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"проведение документов\" (проведениедокументов)_8119f800120f3cadd4dd0ea3cd95a546",
+	"name": "Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"проведение документов\" (проведениедокументов)",
+	"testCaseId": "8119f800120f3cadd4dd0ea3cd95a546",
+	"start": 1778607006561,
+	"stop": 1778607006561,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

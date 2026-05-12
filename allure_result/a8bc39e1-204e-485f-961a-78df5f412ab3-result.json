@@ -1,0 +1,47 @@
+{
+	"uuid": "a8bc39e1-204e-485f-961a-78df5f412ab3",
+	"historyId": "013_справочники_запись.feature_запись элемента справочника \"пользователи\" (пользователи)_4fa741eecf2115c37743c8a04e06ef39",
+	"name": "Запись элемента справочника \"Пользователи\" (Пользователи)",
+	"fullName": "013_справочники_запись.feature_запись элемента справочника \"пользователи\" (пользователи)",
+	"testCaseId": "4fa741eecf2115c37743c8a04e06ef39",
+	"start": 1778607006145,
+	"stop": 1778607006145,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента справочника \"Пользователи\" (Пользователи)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента справочника \"Пользователи\" (Пользователи)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

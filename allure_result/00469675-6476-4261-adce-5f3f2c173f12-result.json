@@ -1,0 +1,47 @@
+{
+	"uuid": "00469675-6476-4261-adce-5f3f2c173f12",
+	"historyId": "023_документы_запись.feature_запись элемента документа \"расход товара\" (расходтовара)_2d8acd0b363975077d5265ea76177897",
+	"name": "Запись элемента документа \"Расход товара\" (РасходТовара)",
+	"fullName": "023_документы_запись.feature_запись элемента документа \"расход товара\" (расходтовара)",
+	"testCaseId": "2d8acd0b363975077d5265ea76177897",
+	"start": 1778607006383,
+	"stop": 1778607006383,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента документа \"Расход товара\" (РасходТовара)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента документа \"Расход товара\" (РасходТовара)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

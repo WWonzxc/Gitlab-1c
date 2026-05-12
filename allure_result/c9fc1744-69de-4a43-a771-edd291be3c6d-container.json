@@ -1,0 +1,42 @@
+{
+	"uuid": "a3420691-d4f4-4ea6-8458-235a78836bce",
+	"name": "Контекст_Запись элемента справочника \"Входящие письма\" (ВходящиеПисьма)",
+	"description": "",
+	"children": [
+		"c9fc1744-69de-4a43-a771-edd291be3c6d"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604759216,
+			"stop": 1778604759275,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604759275,
+			"stop": 1778604759471,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

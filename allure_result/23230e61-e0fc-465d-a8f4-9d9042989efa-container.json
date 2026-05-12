@@ -1,0 +1,42 @@
+{
+	"uuid": "f7d7a3e8-b746-4352-b182-ffd38ed8094e",
+	"name": "Контекст_Открытие формы документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)",
+	"description": "",
+	"children": [
+		"23230e61-e0fc-465d-a8f4-9d9042989efa"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325595443,
+			"stop": 1777325595504,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325595504,
+			"stop": 1777325595651,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

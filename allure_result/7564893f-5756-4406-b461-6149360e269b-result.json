@@ -1,0 +1,47 @@
+{
+	"uuid": "7564893f-5756-4406-b461-6149360e269b",
+	"historyId": "023_документы_запись.feature_запись элемента документа \"заказ\" (заказ)_ce99386295923121045329f9d8f22817",
+	"name": "Запись элемента документа \"Заказ\" (Заказ)",
+	"fullName": "023_документы_запись.feature_запись элемента документа \"заказ\" (заказ)",
+	"testCaseId": "ce99386295923121045329f9d8f22817",
+	"start": 1778607006316,
+	"stop": 1778607006316,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента документа \"Заказ\" (Заказ)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента документа \"Заказ\" (Заказ)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "bea3f64b-7ea6-4e36-a2c6-c4f4365fdf30",
+	"name": "Контекст_Открытие формы обработки \"Редактирование цен\" (РедактированиеЦен)",
+	"description": "",
+	"children": [
+		"986fad5c-b51b-45dd-a4f8-a9d584adb38a"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245189736,
+			"stop": 1777245189815,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245189815,
+			"stop": 1777245189940,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

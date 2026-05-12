@@ -1,0 +1,47 @@
+{
+	"uuid": "c5ca4823-8c55-4a96-8acb-ee8530a353d0",
+	"historyId": "022_документы_формаобъекта.feature_открытие формы документа \"заказ\" (заказ)_b0356901b9ba5d9689675bb0bbec16ec",
+	"name": "Открытие формы документа \"Заказ\" (Заказ)",
+	"fullName": "022_документы_формаобъекта.feature_открытие формы документа \"заказ\" (заказ)",
+	"testCaseId": "b0356901b9ba5d9689675bb0bbec16ec",
+	"start": 1778607006232,
+	"stop": 1778607006232,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы документа \"Заказ\" (Заказ)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы документа \"Заказ\" (Заказ)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

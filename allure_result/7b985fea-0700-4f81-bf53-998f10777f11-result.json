@@ -1,0 +1,118 @@
+{
+	"uuid": "7b985fea-0700-4f81-bf53-998f10777f11",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"управление настройками форм\" (управлениенастройкамиформ)_0be6115c6aaa0bd5c3d6c35c097a6888",
+	"name": "Открытие формы обработки \"Управление настройками форм\" (УправлениеНастройкамиФорм)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"управление настройками форм\" (управлениенастройкамиформ)",
+	"testCaseId": "0be6115c6aaa0bd5c3d6c35c097a6888",
+	"start": 1777325635193,
+	"stop": 1777325636259,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"УправлениеНастройкамиФорм\"",
+			"start": 1777325635611,
+			"stop": 1777325635613,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "УправлениеНастройкамиФорм"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777325635613,
+			"stop": 1777325636250,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777325636250,
+			"stop": 1777325636252,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777325636254,
+			"stop": 1777325636258,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Управление настройками форм\" (УправлениеНастройкамиФорм)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Управление настройками форм\" (УправлениеНастройкамиФорм)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

@@ -1,0 +1,42 @@
+{
+	"uuid": "092b3d2a-2ac9-44f7-a02b-0ba959c3ada4",
+	"name": "Контекст_Открытие формы списка документа \"Приход товара\" (ПриходТовара)",
+	"description": "",
+	"children": [
+		"c0632618-bdaa-4756-a7df-0464635bb7df"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777325591896,
+			"stop": 1777325591967,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777325591967,
+			"stop": 1777325592111,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

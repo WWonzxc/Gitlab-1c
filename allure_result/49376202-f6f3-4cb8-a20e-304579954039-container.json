@@ -1,0 +1,42 @@
+{
+	"uuid": "0680a6b7-9bf6-489b-9155-3336b53a115c",
+	"name": "Контекст_Открытие формы обработки \"Проведение документов\" (ПроведениеДокументов)",
+	"description": "",
+	"children": [
+		"49376202-f6f3-4cb8-a20e-304579954039"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1777245187500,
+			"stop": 1777245187575,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1777245187575,
+			"stop": 1777245187717,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

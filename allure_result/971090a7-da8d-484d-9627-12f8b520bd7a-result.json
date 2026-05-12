@@ -1,0 +1,118 @@
+{
+	"uuid": "971090a7-da8d-484d-9627-12f8b520bd7a",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"административный сервис\" (административныйсервис)_48041d6c35644d81a6ca787914443180",
+	"name": "Открытие формы обработки \"Административный сервис\" (АдминистративныйСервис)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"административный сервис\" (административныйсервис)",
+	"testCaseId": "48041d6c35644d81a6ca787914443180",
+	"start": 1777245183390,
+	"stop": 1777245183985,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму обработки \"АдминистративныйСервис\"",
+			"start": 1777245183801,
+			"stop": 1777245183804,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "АдминистративныйСервис"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1777245183804,
+			"stop": 1777245183977,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1777245183977,
+			"stop": 1777245183981,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1777245183981,
+			"stop": 1777245183984,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Административный сервис\" (АдминистративныйСервис)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Административный сервис\" (АдминистративныйСервис)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

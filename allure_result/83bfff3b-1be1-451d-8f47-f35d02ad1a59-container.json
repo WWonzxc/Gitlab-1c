@@ -1,0 +1,42 @@
+{
+	"uuid": "a50a3854-09d8-4cc6-9d0a-0cd40ddf4a8c",
+	"name": "Контекст_Открытие формы списка справочника \"Контрагенты\" (Контрагенты)",
+	"description": "",
+	"children": [
+		"83bfff3b-1be1-451d-8f47-f35d02ad1a59"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604718852,
+			"stop": 1778604730137,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604730248,
+			"stop": 1778604730607,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

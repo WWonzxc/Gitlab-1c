@@ -1,0 +1,47 @@
+{
+	"uuid": "81789ff8-9336-46f2-bebb-c1a5dfd2b02c",
+	"historyId": "013_справочники_запись.feature_запись элемента справочника \"встречи\" (встречи)_b844d3a3dc6bd394b1777101fa069d97",
+	"name": "Запись элемента справочника \"Встречи\" (Встречи)",
+	"fullName": "013_справочники_запись.feature_запись элемента справочника \"встречи\" (встречи)",
+	"testCaseId": "b844d3a3dc6bd394b1777101fa069d97",
+	"start": 1778607006181,
+	"stop": 1778607006181,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента справочника \"Встречи\" (Встречи)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента справочника \"Встречи\" (Встречи)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

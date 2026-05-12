@@ -1,0 +1,118 @@
+{
+	"uuid": "21df2f3f-6f7c-435e-9ea3-08b44adfcd9e",
+	"historyId": "012_справочники_формаобъекта.feature_открытие формы справочника \"товары\" (товары)_d9c51f558f4d71030c826fad574a8fab",
+	"name": "Открытие формы справочника \"Товары\" (Товары)",
+	"fullName": "012_справочники_формаобъекта.feature_открытие формы справочника \"товары\" (товары)",
+	"testCaseId": "d9c51f558f4d71030c826fad574a8fab",
+	"start": 1778606908439,
+	"stop": 1778606911379,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму справочника \"Товары\"",
+			"start": 1778606909249,
+			"stop": 1778606909254,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "Товары"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778606909254,
+			"stop": 1778606911367,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778606911367,
+			"stop": 1778606911373,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778606911373,
+			"stop": 1778606911379,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы справочника \"Товары\" (Товары)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы справочника \"Товары\" (Товары)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

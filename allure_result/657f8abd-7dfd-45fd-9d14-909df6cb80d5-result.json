@@ -1,0 +1,118 @@
+{
+	"uuid": "657f8abd-7dfd-45fd-9d14-909df6cb80d5",
+	"historyId": "012_справочники_формаобъекта.feature_открытие формы справочника \"настройки торгового оборудования\" (настройкиторговогооборудования)_6069c5de1d95fb85951f3e1b29fda0dd",
+	"name": "Открытие формы справочника \"Настройки торгового оборудования\" (НастройкиТорговогоОборудования)",
+	"fullName": "012_справочники_формаобъекта.feature_открытие формы справочника \"настройки торгового оборудования\" (настройкиторговогооборудования)",
+	"testCaseId": "6069c5de1d95fb85951f3e1b29fda0dd",
+	"start": 1778604739722,
+	"stop": 1778604740451,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму справочника \"НастройкиТорговогоОборудования\"",
+			"start": 1778604740133,
+			"stop": 1778604740139,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "НастройкиТорговогоОборудования"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778604740139,
+			"stop": 1778604740440,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778604740440,
+			"stop": 1778604740445,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778604740445,
+			"stop": 1778604740451,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы справочника \"Настройки торгового оборудования\" (НастройкиТорговогоОборудования)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы справочника \"Настройки торгового оборудования\" (НастройкиТорговогоОборудования)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

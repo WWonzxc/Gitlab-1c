@@ -1,0 +1,42 @@
+{
+	"uuid": "0ffbc627-9829-4e74-977f-f6d2417dde23",
+	"name": "Контекст_Запись элемента справочника \"Организации\" (Организации)",
+	"description": "",
+	"children": [
+		"3fdebb34-9846-427d-aed2-ac58c7019d1d"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778604818358,
+			"stop": 1778604818443,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778604818443,
+			"stop": 1778604818546,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}

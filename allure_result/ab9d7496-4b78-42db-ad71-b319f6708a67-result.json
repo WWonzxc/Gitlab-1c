@@ -1,0 +1,47 @@
+{
+	"uuid": "ab9d7496-4b78-42db-ad71-b319f6708a67",
+	"historyId": "023_документы_запись.feature_запись элемента документа \"операция по учету товаров\" (операцияпоучетутоваров)_ccac4f2d72d85869161a56b703bef3f8",
+	"name": "Запись элемента документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)",
+	"fullName": "023_документы_запись.feature_запись элемента документа \"операция по учету товаров\" (операцияпоучетутоваров)",
+	"testCaseId": "ccac4f2d72d85869161a56b703bef3f8",
+	"start": 1778607006330,
+	"stop": 1778607006330,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Запись элемента документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)"
+		},
+		{
+			"name": "feature",
+			"value": "Запись элемента документа \"Операция по учету товаров\" (ОперацияПоУчетуТоваров)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

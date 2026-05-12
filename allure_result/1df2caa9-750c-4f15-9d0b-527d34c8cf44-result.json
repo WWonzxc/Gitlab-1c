@@ -1,0 +1,47 @@
+{
+	"uuid": "1df2caa9-750c-4f15-9d0b-527d34c8cf44",
+	"historyId": "042_отчеты_формаобъекта.feature_открытие формы отчета \"продажи\" (дашбордпродажи)_e0717ec99344b35f8bf0d39aeccedf70",
+	"name": "Открытие формы отчета \"Продажи\" (ДашбордПродажи)",
+	"fullName": "042_отчеты_формаобъекта.feature_открытие формы отчета \"продажи\" (дашбордпродажи)",
+	"testCaseId": "e0717ec99344b35f8bf0d39aeccedf70",
+	"start": 1778607006465,
+	"stop": 1778607006465,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы отчета \"Продажи\" (ДашбордПродажи)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы отчета \"Продажи\" (ДашбордПродажи)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

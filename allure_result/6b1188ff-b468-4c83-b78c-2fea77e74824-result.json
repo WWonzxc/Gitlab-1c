@@ -1,0 +1,47 @@
+{
+	"uuid": "6b1188ff-b468-4c83-b78c-2fea77e74824",
+	"historyId": "052_обработки_формаобъекта.feature_открытие формы обработки \"настройки пользователя\" (настройкипользователя)_d214f317eb3823a4b8c733ce9f5153a0",
+	"name": "Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)",
+	"fullName": "052_обработки_формаобъекта.feature_открытие формы обработки \"настройки пользователя\" (настройкипользователя)",
+	"testCaseId": "d214f317eb3823a4b8c733ce9f5153a0",
+	"start": 1778607006549,
+	"stop": 1778607006549,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "skipped",
+	"stage": "finished",
+	"steps": [],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы обработки \"Настройки пользователя\" (НастройкиПользователя)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}
