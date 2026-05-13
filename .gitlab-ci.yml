@@ -11,6 +11,7 @@ default:
 stages:
   - test
   - report
+  - notify
 
 smoke_tests:
   stage: test
@@ -35,3 +36,19 @@ allure_report:
     expire_in: 30 days
     when: always
   when: always
+
+send_report_email:
+  stage: notify
+  script:
+    - echo "Отправка отчёта на почту..."
+    - |
+      powershell -Command "
+        $pass = ConvertTo-SecureString '$env:SMTP_PASS' -AsPlainText -Force
+        $cred = New-Object System.Management.Automation.PSCredential('$env:SMTP_USER', $pass)
+        $jobUrl = '$env:CI_PROJECT_URL/-/pipelines/$env:CI_PIPELINE_ID'
+        $body = 'Конвейер GitLab CI/CD завершён.`nБаза: $env:DB`nСервер: $env:SERVER_1C`nСсылка на pipeline: ' + $jobUrl
+        Send-MailMessage -From '$env:SMTP_USER' -To '$env:SMTP_USER' -Subject 'Allure Report — $env:DB' -Body $body -SmtpServer 'smtp.mail.yahoo.com' -Port 587 -UseSsl -Credential $cred -Encoding UTF8
+      "
+  when: always
+  needs:
+    - allure_report
