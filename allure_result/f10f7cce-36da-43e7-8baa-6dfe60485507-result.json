@@ -1,0 +1,118 @@
+{
+	"uuid": "f10f7cce-36da-43e7-8baa-6dfe60485507",
+	"historyId": "011_справочники_формасписка.feature_открытие формы списка справочника \"варианты отчетов\" (хранилищевариантовотчетов)_aa87d1131429c69c19f6619b26d921c0",
+	"name": "Открытие формы списка справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)",
+	"fullName": "011_справочники_формасписка.feature_открытие формы списка справочника \"варианты отчетов\" (хранилищевариантовотчетов)",
+	"testCaseId": "aa87d1131429c69c19f6619b26d921c0",
+	"start": 1778659332591,
+	"stop": 1778659333454,
+	"statusDetails": {
+		"known": false,
+		"muted": false,
+		"flaky": false
+	},
+	"status": "passed",
+	"stage": "finished",
+	"steps": [
+		{
+			"name": "Дано Я открываю основную форму списка справочника \"ХранилищеВариантовОтчетов\"",
+			"start": 1778659332993,
+			"stop": 1778659332998,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ХранилищеВариантовОтчетов"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если появилось предупреждение Тогда",
+			"start": 1778659332998,
+			"stop": 1778659333442,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "Если имя текущей формы \"ErrorWindow\" Тогда",
+			"start": 1778659333443,
+			"stop": 1778659333446,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [
+				{
+					"name": "Парам1",
+					"value": "ErrorWindow"
+				}
+			],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрываю текущее окно",
+			"start": 1778659333447,
+			"stop": 1778659333452,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"parameters": [],
+	"labels": [
+		{
+			"name": "story",
+			"value": "Открытие формы списка справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)"
+		},
+		{
+			"name": "feature",
+			"value": "Открытие формы списка справочника \"Варианты отчетов\" (ХранилищеВариантовОтчетов)"
+		},
+		{
+			"name": "tag",
+			"value": "SmokeTest"
+		},
+		{
+			"name": "tag",
+			"value": "tree"
+		},
+		{
+			"name": "package",
+			"value": "tests"
+		},
+		{
+			"name": "host",
+			"value": "WIN-1DB4EQGD0K8"
+		}
+	],
+	"links": [],
+	"attachments": [],
+	"description": null
+}

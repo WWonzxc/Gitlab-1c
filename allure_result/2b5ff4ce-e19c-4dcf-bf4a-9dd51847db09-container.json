@@ -1,0 +1,42 @@
+{
+	"uuid": "678e299d-e295-42da-821e-5c538558e930",
+	"name": "Контекст_Открытие формы списка справочника \"Товары\" (Товары)",
+	"description": "",
+	"children": [
+		"2b5ff4ce-e19c-4dcf-bf4a-9dd51847db09"
+	],
+	"befores": [
+		{
+			"name": "Дано Я запускаю сценарий открытия TestClient или подключаю уже существующий",
+			"start": 1778659330152,
+			"stop": 1778659330225,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		},
+		{
+			"name": "И Я закрыл все окна клиентского приложения",
+			"start": 1778659330225,
+			"stop": 1778659330351,
+			"status": "passed",
+			"stage": "finished",
+			"statusDetails": {
+				"known": false,
+				"muted": false,
+				"flaky": false
+			},
+			"parameters": [],
+			"attachments": [],
+			"steps": []
+		}
+	],
+	"start": null,
+	"stop": null
+}
