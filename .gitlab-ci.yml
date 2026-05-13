@@ -25,7 +25,7 @@ smoke_tests:
   stage: test
   script:
     - echo "Запуск дымовых тестов..."
-    - '& "$env:1cv8c_PATH" /S"$env:SERVER_1C\$env:DB" /N"$env:DB_USER" /P"$env:DB_PWD" /TestManager /Execute "$VA_EPF" /C"StartFeaturePlayer;QuietInstallVanessaExt;VAParams=$VA_PARAM"'
+    - '& "$env:1cv8c_PATH" /S"$env:SERVER_1C\$env:DB" /N"$env:DB_USER" /P"$env:DB_PWD" /TestManager /Execute "$VA_EPF" /C"StartFeaturePlayer;QuietInstallVanessaExt;VAParams=C:\Van_test\config-vanessa\VAParams.json"'
   timeout: 4 hours
   artifacts:
     paths:
