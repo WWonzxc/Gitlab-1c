@@ -1,3 +1,11 @@
+stages:
+    - test
+test:
+    stage: test
+    script:
+        #включаем понимание системой кириллицы
+        - chcp 65001
+        
 before_script:
   - chcp 65001
   - $VA_EPF = $env:VANESSA_PATH
