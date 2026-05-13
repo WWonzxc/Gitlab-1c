@@ -1,3 +1,9 @@
+before_script:
+  - chcp 65001
+  - $VA_EPF = $env:VANESSA_PATH
+  - $VA_PARAM = "C:\Van_test\config-vanessa\VAParams.json"
+  - $ALLURE_SOURCE = $env:ALLURE_SOURCE_PATH
+
 default:
   tags:
     - smoke-runner
@@ -9,11 +15,8 @@ stages:
 smoke_tests:
   stage: test
   script:
-    - chcp 65001
-    - $VA_EPF = "C:\Van_test\vanessa-automation\vanessa-automation.epf"
-    - $VA_PARAM = "C:\Van_test\config-vanessa\VAParams.json"
     - echo "Запуск дымовых тестов..."
-    - '& "C:\Program Files (x86)\1cv8\8.3.27.1936\bin\1cv8c.exe" /S"WIN-1DB4EQGD0K8\dev_base" /N"Администратор" /P"Admin123" /TestManager /Execute $VA_EPF /C"StartFeaturePlayer;QuietInstallVanessaExt;VAParams=$VA_PARAM"'
+    - '& "$env:1cv8c_PATH" /N"$env:DB_USER" /P"$env:DB_PWD" /TestManager /Execute "$VA_EPF" /IBConnectionString "Srvr=""$env:SERVER_1C"";Ref=""$env:DB"";" /C"StartFeaturePlayer;QuietInstallVanessaExt;VAParams=$VA_PARAM"'
   timeout: 4 hours
   artifacts:
     paths:
@@ -25,7 +28,7 @@ allure_report:
   stage: report
   script:
     - echo "Формирование отчёта Allure..."
-    - '& "C:\allure\bin\allure.bat" generate "C:\1c-repo\allure_result" --clean -o allure-report --single-file'
+    - '& "$env:ALLURE_PATH" generate "$ALLURE_SOURCE" --clean -o allure-report --single-file'
   artifacts:
     paths:
       - allure-report/
